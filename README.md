@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived.** New repositories no longer use this action. Initial issues are now created by the `aossie-seed-issues` skill in [AOSSIE-Org/.skills](https://github.com/AOSSIE-Org/.skills) (admin plugin), which keeps these issue banks. Existing workflows that reference this action keep working.
+
 <!-- Don't delete it -->
 <div name="readme-top"></div>
 
